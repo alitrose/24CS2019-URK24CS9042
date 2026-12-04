@@ -1,3 +1,5 @@
+cat << 'EOF' > student-work/Experiment-01/README.md
+
 \# Experiment 1: Git Essentials
 
 Course Code: 24CS2019
@@ -14,7 +16,7 @@ To perform basic Git operations.
 
 \## Student Details
 
-Name: Alit Rose M M
+Name: ALIT ROSE M M
 
 Register Number: URK24CS9042
 
@@ -43,6 +45,8 @@ Register Number: URK24CS9042
 \## Result
 
 Git operations were successfully performed.
+
+EOF
 
 
 
